@@ -12,7 +12,7 @@
 <h4 align="center">Languages, Frameworks, and Tools I use the most</h4>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,html,css,md,latex,bash,react,pytorch,sklearn,tensorflow,opencv,docker,kafka,vscode,idea,git,azure,github,gitlab,discord&perline=5" />
+    <img src="https://skillicons.dev/icons?i=py,html,css,md,latex,bash,powershell,react,pytorch,sklearn,tensorflow,opencv,docker,kafka,vscode,idea,git,azure,github,gitlab,discord,kafka,openshift,postgres&perline=5" />
   </a>
 </p>
 
